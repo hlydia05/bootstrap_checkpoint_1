@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyFlavor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- navigation bar with the restaurant's name on the left and navigation links (Home, Menu, About Us, Contact) on the right. -->
+    <header>
+      <nav class="navbar navbar-expand-lg bg-dark navbar-dark px-5 fixed-top">
+        <!-- sticky-top -->
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold fs-3" href="#">
+            <i class="fas fa-utensils me-2"></i>MyFlavor
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#myFlavorNav"
+            aria-controls="myFlavorNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="myFlavorNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="#myFlavor-hero"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#myFlavor-menu">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#myFlavor-about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#myFlavor-contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- hero section with an image background showcasing a delicious dish and a heading and a button in the center of the section. -->
+    <section id="myFlavor-hero">
+      <div
+        class="myFlavor-hero d-flex align-items-center justify-content-center text-center text-white"
+      >
+        <div class="container">
+          <h1 class="display-3 fw-bold">We Make your Tastebuds Happy</h1>
+          <p class="lead mb-4">
+            Homemade dishes, unforgettable moments, and a sprinkle of love
+          </p>
+          <a
+            href="#myFlavor-menu"
+            class="btn btn-danger btn-lg px-5 py-3 fw-bold"
+            >Explore our menu</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu section with grid layout -->
+    <section id="myFlavor-menu" class="py-5 orange-bg">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Here are our Signature Dishes</h2>
+          <p class="text-muted">
+            Crafted with love and the freshest ingredients
+          </p>
+        </div>
+        <!-- dishes list -->
+        <div class="row g-4">
+          <!-- Dish 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1719250726371-b4076d48ce6c?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="Carbonara"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Carbonara</h5>
+                <p class="card-text text-secondary">
+                  Spaghetti, crispy pancetta, eggs, Parmesan cheese, black
+                  pepper, and a touch of garlic
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3"
+                >
+                  <span class="fw-bold fs-5 text-dark">$24.99</span>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Dish 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden transition-all"
+            >
+              <img
+                src="https://plus.unsplash.com/premium_photo-1695240028318-68fe4db68eef?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="Risotto"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Risotto</h5>
+                <p class="card-text text-secondary">
+                  Broth, Arborio rice, Parmesan cheese, butter, onions, and a
+                  touch of white wine
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3"
+                >
+                  <span class="fw-bold fs-5 text-dark">$18.50</span>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Dish 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1692071097529-320eb2b32292?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="Bolognese"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Bolognese</h5>
+                <p class="card-text text-secondary">
+                  Pasta, beef, tomatoes, onions, garlic, carrots, celery, and
+                  herbs
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3"
+                >
+                  <span class="fw-bold fs-5 text-dark">$16.99</span>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Dish 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden transition-all"
+            >
+              <img
+                src="https://plus.unsplash.com/premium_photo-1700746098867-29b475283b51?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="Gnocchi"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Gnocchi</h5>
+                <p class="card-text text-secondary">
+                  Potato dumplings, sauce of choice, typically made with
+                  pottoes, flour, eggs, butter, and Parmesan cheese.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3"
+                >
+                  <span class="fw-bold fs-5 text-dark">$20.50</span>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Dish 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=581&q=80"
+                class="card-img-top"
+                alt="Pizza Margherita"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Pizza Margherita</h5>
+                <p class="card-text text-secondary">
+                  Tomato sauce, fresh mozzarella, basil, olive oil, and a light,
+                  crispy crust
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-3"
+                >
+                  <span class="fw-bold fs-5 text-dark">$12.50</span>
+                  <i class="fas fa-star text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About us section with two-column layout -->
+    <section id="myFlavor-about" class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+              alt="Restaurant interior"
+              class="img-fluid shadow-lg rounded-4"
+            />
+          </div>
+          <div class="col-md-6">
+            <h2 class="fw-bold">Our Story</h2>
+            <p class="text-muted">
+              Founded in 2010, MyFlavor brings the soul of traditional recipes with a modern twist.
+            </p>
+
+            <p>
+              At MyFlavor, we believe every dish tells a story. Our chefs
+              source local, organic ingredients to craft meals that celebrate
+              global flavors. From intimate dinners to family gatherings, we aim
+              to create a warm and inviting atmosphere where food becomes an
+              experience. Come taste the difference passion makes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section with a form -->
+    <section id="myFlavor-contact" class="py-5 orange-bg">
+      <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="text-center fw-bold mb-4">Reservation & Questions</h2>
+          <p class="text-center text-muted mb-5">Book a table or ask us anything.</p>
+          <div class="card shadow border-0 p-4 rounded-3">
+            <form id="contact-form">
+              <div class="mb-3">
+                <label for="name" class="form-label fw-semibold">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Lydia Hiou" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label fw-semibold">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="msg" class="form-label fw-semibold">Message / Special requests</label>
+                <textarea class="form-control" id="msg" rows="4" placeholder="Tell us about your event or send us a message..."></textarea>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn btn-danger btn-lg">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- Footer with copyright information and social media icons -->
+  <footer class="myFlavor-footer py-4 bg-dark text-white">
+    <div class="container text-center">
+      <div class="social-icons mb-3">
+        <a href="#" class="text-white mx-2"><i class="fa-brands fa-facebook-f"></i></i></a>
+        <a href="#" class="text-white mx-2"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="text-white mx-2"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+      <p class="mb-0">&copy; 2026 MyFlavor Restaurant. Enjoy the moment.</p>
+    </div>
+  </footer>
+  </body>
+  <script
+    src="https://kit.fontawesome.com/2b2e46269c.js"
+    crossorigin="anonymous"
+  ></script>
+</html>
